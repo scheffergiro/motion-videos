@@ -9,15 +9,15 @@ const lines = [
 
 export function HookScene() {
   const frame = useCurrentFrame();
-  const {fps} = useVideoConfig();
+  const {fps, durationInFrames} = useVideoConfig();
   const accent = interpolate(frame, [10, 27], [0, 1], {...clamp, easing: ease});
-  const exit = interpolate(frame, [46, 54], [0, 1], {...clamp, easing: ease});
+  const exit = interpolate(frame, [durationInFrames - 8, durationInFrames], [0, 1], {...clamp, easing: ease});
 
   return (
     <Backdrop>
       <AbsoluteFill style={{
-        translate: `0 ${interpolate(frame, [0, 54], [-9, 18], clamp) - 50 * exit}px`,
-        scale: interpolate(frame, [0, 54], [1, 1.025], clamp),
+        translate: `0 ${interpolate(frame, [0, durationInFrames], [-9, 18], clamp) - 50 * exit}px`,
+        scale: interpolate(frame, [0, durationInFrames], [1, 1.025], clamp),
         opacity: 1 - 0.84 * exit,
       }}>
         <div style={{position: 'absolute', left: 96, top: 356}}>

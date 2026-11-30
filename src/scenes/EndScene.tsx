@@ -8,10 +8,10 @@ export function EndScene() {
   const pulse = interpolate(frame, [18, 25, 34, 41, 51], [1, 1.046, 1, 1.027, 1], clamp);
 
   return (
-    <Backdrop timeOffset={120} arc={false}>
+    <Backdrop arc={false}>
       <div aria-hidden style={{
         position: 'absolute', left: 755, top: 412, width: 402, height: 872, overflow: 'hidden',
-        translate: `${interpolate(frame, [0, 57], [48, -12], clamp)}px 0`,
+        translate: `${interpolate(frame, [0, 75], [48, -12], clamp)}px 0`,
       }}>
         <Img src={staticFile(logoFile)} style={{width: 1176, maxWidth: 'none', display: 'block'}} />
       </div>

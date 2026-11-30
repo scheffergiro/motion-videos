@@ -92,13 +92,13 @@ function LandingPage({frame}: {frame: number}) {
 
 export function ShowcaseScene() {
   const frame = useCurrentFrame();
-  const {fps} = useVideoConfig();
+  const {fps, durationInFrames} = useVideoConfig();
   const enter = spring({frame, fps, config: {damping: 25, stiffness: 165, mass: 1, overshootClamping: true}});
   const focus = interpolate(frame, [12, 25, 36, 55], [0, 1, 1, 0.35], {...clamp, easing: ease});
-  const exit = interpolate(frame, [59, 66], [0, 1], {...clamp, easing: ease});
+  const exit = interpolate(frame, [durationInFrames - 7, durationInFrames], [0, 1], {...clamp, easing: ease});
 
   return (
-    <Backdrop timeOffset={54}>
+    <Backdrop timeOffset={2.7 * fps}>
       <AbsoluteFill style={{opacity: 1 - 0.85 * exit, translate: `0 ${-44 * exit}px`}}>
         <div style={{
           position: 'absolute', top: 308, left: 192, rotate: `${9 - 6.7 * enter - 0.7 * focus}deg`,

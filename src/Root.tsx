@@ -8,13 +8,13 @@ function SchefferSitesPromo() {
 
   return (
     <Series>
-      <Series.Sequence name="Gancho" durationInFrames={1.8 * fps} premountFor={fps}>
+      <Series.Sequence name="Gancho" durationInFrames={2.7 * fps} premountFor={fps}>
         <HookScene />
       </Series.Sequence>
-      <Series.Sequence name="Landing page e diferenciais" durationInFrames={2.2 * fps} premountFor={fps}>
+      <Series.Sequence name="Landing page e diferenciais" durationInFrames={3.6 * fps} premountFor={fps}>
         <ShowcaseScene />
       </Series.Sequence>
-      <Series.Sequence name="Marca e chamada final" durationInFrames={2 * fps} premountFor={fps}>
+      <Series.Sequence name="Marca e chamada final" durationInFrames={2.7 * fps} premountFor={fps}>
         <EndScene />
       </Series.Sequence>
     </Series>
@@ -24,11 +24,11 @@ function SchefferSitesPromo() {
 export function Root() {
   return (
     <>
-      <Composition id="SchefferSites6s" component={SchefferSitesPromo} width={1080} height={1920} fps={30} durationInFrames={180} />
+      <Composition id="SchefferSites9s" component={SchefferSitesPromo} width={1080} height={1920} fps={30} durationInFrames={270} />
       <Folder name="Cenas">
-        <Composition id="Gancho" component={HookScene} width={1080} height={1920} fps={30} durationInFrames={54} />
-        <Composition id="LandingPage" component={ShowcaseScene} width={1080} height={1920} fps={30} durationInFrames={66} />
-        <Composition id="Marca" component={EndScene} width={1080} height={1920} fps={30} durationInFrames={60} />
+        <Composition id="Gancho" component={HookScene} width={1080} height={1920} fps={30} durationInFrames={81} />
+        <Composition id="LandingPage" component={ShowcaseScene} width={1080} height={1920} fps={30} durationInFrames={108} />
+        <Composition id="Marca" component={EndScene} width={1080} height={1920} fps={30} durationInFrames={81} />
       </Folder>
     </>
   );
