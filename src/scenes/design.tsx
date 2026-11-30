@@ -35,7 +35,7 @@ export function reveal(frame: number, fps: number, delay: number, distance: numb
 export function Backdrop({children, timeOffset = 0, arc = true}: {children: ReactNode; timeOffset?: number; arc?: boolean}) {
   const frame = useCurrentFrame() + timeOffset;
   const {fps} = useVideoConfig();
-  const drift = interpolate(frame, [0, 9 * fps - 1], [0, 59], clamp);
+  const drift = interpolate(frame, [0, 10.6 * fps - 1], [0, 59], clamp);
   return (
     <AbsoluteFill style={{overflow: 'hidden', background: colors.mist, color: colors.ink, fontFamily: 'Outfit Variable, sans-serif'}}>
       {arc && <div aria-hidden style={{

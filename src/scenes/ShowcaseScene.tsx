@@ -98,7 +98,7 @@ export function ShowcaseScene() {
   const exit = interpolate(frame, [durationInFrames - 7, durationInFrames], [0, 1], {...clamp, easing: ease});
 
   return (
-    <Backdrop timeOffset={2.7 * fps}>
+    <Backdrop timeOffset={3.9 * fps}>
       <AbsoluteFill style={{opacity: 1 - 0.85 * exit, translate: `0 ${-44 * exit}px`}}>
         <div style={{
           position: 'absolute', top: 308, left: 192, rotate: `${9 - 6.7 * enter - 0.7 * focus}deg`,
