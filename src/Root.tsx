@@ -9,6 +9,7 @@ function SchefferSitesPromo() {
 
   return (
     <>
+      <Audio name="Trilha ambiente original" src={staticFile('trilha-ambiente.wav')} premountFor={fps} />
       <Audio name="Narração" src={staticFile('narracao.mp3')} premountFor={fps} />
       <Series>
         <Series.Sequence name="Gancho" durationInFrames={3.9 * fps} premountFor={fps}>

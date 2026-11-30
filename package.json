@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "studio": "remotion studio",
-    "render": "remotion render src/index.ts SchefferSitesNarrado out/scheffer-sites-narrado.mp4",
+    "render": "remotion render src/index.ts SchefferSitesNarrado out/scheffer-sites-com-trilha.mp4",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
